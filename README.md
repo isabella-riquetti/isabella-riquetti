@@ -15,40 +15,10 @@
 I'm a developer who likes turning ideas into small, working things, and then telling people about them here. When I'm not coding you'll usually find me practicing archery, deep in a manga, gaming, or being supervised by a cat.
 
 - ⚡ Passions: cats, programming, archery, manga, and gaming
-- 🌐 Check out my latest full projects: **[planye](https://planye.com/)** and **[habity.care](https://habity.care/)**
+- 🌐 Check out my latest full projects: **[planye](https://vetvitae.com/)** , **[planye](https://planye.com/)** and **[habity.care](https://habity.care/)**
 - 📝 More about me on my personal site: **[Riquetti Studio](http://riquetti.com.br/)** and **[isabella-riquetti.netlify.app](http://isabella-riquetti.netlify.app/)**
 - 🔭 Currently leveling up my DevOps skills
 - 🤝 Open to collaborating on open source projects
-
----
-
-### 🎯 Goals — new chapter
-
-I finished my last goal list, so here's what's next:
-
-- [ ] Go deeper into Docker: multi-container apps with Docker Compose
-- [ ] Set up a CI/CD pipeline for one of my projects
-- [ ] Keep growing **[planye](https://planye.com/)** with new features
-- [ ] Help small companies to have their own websites
-- [ ] Win Shipathon
-- [ ] Attend or speak at a tech meetup
-
-<details>
-<summary>✅ Previously completed goals</summary>
-<br>
-
-- [x] Participate in a Hackathon
-- [x] Contribute to open source
-- [x] Learn basic TypeScript
-- [x] Learn more about Docker
-- [x] Create a personal website
-- [x] Share my GitLab metrics here in my README
-- [x] Create a basic chat using webhooks
-- [x] Use webhooks to build a change-notification system
-- [x] Build a portfolio
-- [x] Ship a full working website — [habity.care](https://habity.care/)
-
-</details>
 
 ---
 
@@ -66,12 +36,15 @@ I finished my last goal list, so here's what's next:
 ### 🚀 Featured project
 
 <div align="center">
+
+#### [VetVitae](https://vetvitae.com/)
+A full working web app and android app for pet care and health tracking.
   
 #### [planye](https://planye.com/)
-A full working web app currently already with users that was created as a full replacement for phisical planners.
+A full working web and android app currently already with users that was created as a full replacement for phisical planners.
 
 #### [habity.care](https://habity.care/)
-A full working website I built end-to-end — one of my proudest projects so far using AI to enhance beauty routines.
+A full working website I built end-to-end, one of my proudest projects so far using AI to enhance beauty routines.
 
 </div>
 
