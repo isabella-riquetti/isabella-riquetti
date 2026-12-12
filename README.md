@@ -15,7 +15,7 @@
 I'm a developer who likes turning ideas into small, working things, and then telling people about them here. When I'm not coding you'll usually find me practicing archery, deep in a manga, gaming, or being supervised by a cat.
 
 - ⚡ Passions: cats, programming, archery, manga, and gaming
-- 🌐 Check out my latest full projects: **[planye](https://vetvitae.com/)** , **[planye](https://planye.com/)** and **[habity.care](https://habity.care/)**
+- 🌐 Check out my latest full projects: **[VetVitae](https://vetvitae.com/)** , **[planye](https://planye.com/)** and **[habity.care](https://habity.care/)**
 - 📝 More about me on my personal site: **[Riquetti Studio](http://riquetti.com.br/)** and **[isabella-riquetti.netlify.app](http://isabella-riquetti.netlify.app/)**
 - 🔭 Currently leveling up my DevOps skills
 - 🤝 Open to collaborating on open source projects
